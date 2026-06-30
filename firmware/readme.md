@@ -1,0 +1,1 @@
+Here we will write the firmware once the pcb design is completed.
